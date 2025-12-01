@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">ББайт</string>
+    <string name="convert_title">Конвертер единиц информации</string>
+    <string name="start">Начать</string>
+    <string name="enter_num">Введите число</string>
+    <string name="on">Из</string>
+    <string name="in">В</string>
+    <string name="create">Вычислить</string>
+    <string name="data">Выбранные данные</string>
+    <string name="_0">0</string>
+    <string name="back">Вернуться</string>
+    <string-array name="bite_array">
+        <item>Байт</item>
+        <item>Килобайт</item>
+        <item>Мегабайт</item>
+        <item>Гигабайт</item>
+        <item>Терабайт</item>
+        <item>Петабайт</item>
+    </string-array>
+</resources>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ResultActivity"
+    android:background="@color/blue">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="210sp"
+        android:layout_height="wrap_content"
+        android:text="@string/convert_title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:layout_marginTop="20sp"
+        android:textStyle="bold"
+        android:textAlignment="center"/>
+
+    <TextView
+        android:id="@+id/title_res"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/data"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:layout_marginTop="20sp"
+        android:layout_marginStart="20sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/data1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title_res"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:layout_marginTop="20sp"
+        android:layout_marginStart="20sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/data2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_0"
+        app:layout_constraintStart_toEndOf="@id/data1"
+        app:layout_constraintTop_toBottomOf="@id/title_res"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:layout_marginTop="20sp"
+        android:layout_marginStart="20sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/res"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/data"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/data1"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:layout_marginTop="20sp"
+        android:layout_marginStart="20sp"
+        android:textStyle="bold"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_ent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/res"
+        android:layout_marginTop="80sp"
+        android:text="@string/back"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:background="@drawable/button"
+        android:paddingLeft="44sp"
+        android:paddingRight="44sp"
+        android:paddingTop="14sp"
+        android:paddingBottom="15sp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

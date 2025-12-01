@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SecondActivity"
+    android:background="@color/blue">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="210sp"
+        android:layout_height="wrap_content"
+        android:text="@string/convert_title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:layout_marginTop="20sp"
+        android:textStyle="bold"
+        android:textAlignment="center"/>
+
+    <EditText
+        android:id="@+id/num"
+        android:layout_width="match_parent"
+        android:layout_height="48sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title"
+        android:layout_marginTop="138sp"
+        android:layout_marginStart="20sp"
+        android:layout_marginEnd="20sp"
+        android:hint="@string/enter_num"
+        android:textSize="18sp"
+        android:paddingStart="14sp"
+        android:paddingEnd="133sp"
+        android:inputType="number"
+        android:autofillHints=""
+        android:background="@drawable/back"/>
+
+    <TextView
+        android:id="@+id/on"
+        android:layout_width="145sp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/num"
+        android:layout_marginStart="20sp"
+        android:text="@string/on"
+        android:textSize="18sp"
+        android:layout_marginTop="8sp"
+        android:textColor="@color/white"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@+id/on"
+        app:layout_constraintTop_toBottomOf="@id/num"
+        android:layout_marginStart="68sp"
+        android:text="@string/in"
+        android:textSize="18sp"
+        android:layout_marginTop="8sp"
+        android:textColor="@color/white"/>
+
+    <Spinner
+        android:id="@+id/spin1"
+        android:layout_width="160sp"
+        android:layout_height="48sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/on"
+        android:layout_marginTop="8sp"
+        android:layout_marginStart="20sp"
+        android:background="@drawable/back"
+        android:paddingStart="15sp"
+        android:paddingEnd="10sp"/>
+
+    <Spinner
+        android:id="@+id/spin2"
+        android:layout_width="160sp"
+        android:layout_height="48sp"
+        app:layout_constraintStart_toEndOf="@id/spin1"
+        app:layout_constraintTop_toBottomOf="@id/on"
+        android:layout_marginTop="8sp"
+        android:layout_marginStart="50sp"
+        android:background="@drawable/back"
+        android:paddingStart="15sp"
+        android:paddingEnd="10sp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/butt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/spin2"
+        android:layout_marginTop="223sp"
+        android:text="@string/create"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:background="@drawable/button"
+        android:paddingLeft="44sp"
+        android:paddingRight="44sp"
+        android:paddingTop="14sp"
+        android:paddingBottom="15sp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
